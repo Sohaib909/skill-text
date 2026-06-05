@@ -1,0 +1,9 @@
+node_modules
+hashPwd.js
+.env
+/.env
+
+# env files (can opt-in for committing if needed)
+.env
+.env.local
+.env*.local
